@@ -14,3 +14,5 @@ venv/
 artifacts/models/
 *.zip
 *.pkl
+# Generated Python packaging metadata
+*.egg-info/
