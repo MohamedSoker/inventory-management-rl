@@ -1,0 +1,3 @@
+condition,threshold_reward,runs_reaching_threshold,total_runs,mean_timesteps_to_threshold
+unshaped,3370.8,5,5,10000.0
+shaped,3370.8,5,5,10000.0
