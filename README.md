@@ -161,3 +161,22 @@ Trained models are stored locally under `artifacts/models/` and excluded from Gi
 The environment uses Gymnasium seeding, and the experiment pipeline records training and evaluation seeds.
 
 Install the dependencies and execute the test and experiment commands above to reproduce the project.
+
+## Training-seed-level paired comparisons
+
+Each PPO model was evaluated on the same 30 evaluation scenarios.
+Paired differences were calculated separately for each of five
+independent training seeds. Confidence intervals use Student's
+t-distribution with 4 degrees of freedom.
+
+| Comparison | Mean Difference | 95% CI |
+|---|---:|---:|
+| Unshaped PPO - Fixed | 312.85 | [214.23, 411.47] |
+| Unshaped PPO - Random | 1873.02 | [1774.40, 1971.64] |
+| Shaped PPO - Fixed | 310.45 | [208.19, 412.70] |
+| Shaped PPO - Random | 1870.61 | [1768.36, 1972.87] |
+| Shaped PPO - Unshaped PPO | -2.41 | [-9.55, 4.74] |
+
+The results show that both PPO configurations outperform the
+baseline policies in the tested scenarios. No clear performance
+difference was observed between shaped and unshaped PPO.
